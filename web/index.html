@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#fffdf5"><meta name="description" content="여러 책을 읽고, 책마다 생각과 대화를 모으는 나의 독서 공간, 책가방.">
+  <title>책가방 — 읽고, 생각을 나누다</title>
+  <link rel="icon" href="assets/icon-flat.svg" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest?v=ver34-pages-3"><link rel="stylesheet" href="assets/fonts/fonts.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/innks/NanumSquareRound@master/nanumsquareround.min.css"><link rel="stylesheet" href="styles.css?v=ver34-pages-3"><link rel="stylesheet" href="mobile.css?v=ver34-pages-3"><link rel="stylesheet" href="bookbag.css?v=ver34-pages-3"><link rel="stylesheet" href="usability.css?v=ver34-pages-3"><link rel="stylesheet" href="portraits.css?v=ver34-pages-3">
+  <link rel="stylesheet" href="flat.css?v=ver34-pages-3">
+  <link rel="stylesheet" href="keyboard.css?v=ver34-pages-3">
+  <link rel="stylesheet" href="review.css?v=ver34-pages-3">
+  <link rel="stylesheet" href="highlights.css?v=ver34-pages-3">
+  <link rel="stylesheet" href="glossary.css?v=ver34-pages-3">
+  <link rel="stylesheet" href="reader-pages.css?v=ver34-pages-3">
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 이동</a>
+  <aside class="sidebar">
+    <a class="brand" href="#shelf"><span class="brand-mark"><img src="assets/icon-flat.svg" width="40" height="40" alt=""></span> 책가방</a>
+    <p class="brand-caption">읽고, 생각을 나누다</p>
+    <nav aria-label="주요 메뉴" id="desktop-nav"></nav>
+    <div class="sidebar-bottom"><b>읽는 즐거움,<br>나누는 즐거움.</b><p>한 권에서 시작되는 새로운 생각</p><button class="text-button" data-action="about">책가방 이용 안내 ↗</button></div>
+  </aside>
+  <div class="workspace"><header class="topbar"><a class="mobile-brand brand" href="#shelf"><span class="brand-mark"><img src="assets/icon-flat.svg" width="40" height="40" alt=""></span> 책가방</a><span class="topbar-caption">오늘도 새로운 생각을 만나는 시간</span><div class="topbar-right"><button class="avatar" aria-label="이용 안내" data-action="about">나</button></div></header><main id="main" tabindex="-1"></main></div>
+  <button id="chat-fab" class="chat-fab" data-action="chat" aria-label="이 책의 토의방 열기" hidden></button>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="모바일 메뉴"></nav>
+  <dialog id="dialog"><div id="dialog-content"></div><button class="dialog-close" data-action="close-dialog" aria-label="닫기">×</button></dialog>
+  <dialog id="chapter-event" aria-labelledby="chapter-event-title"><div id="chapter-event-content"></div></dialog>
+  <dialog id="book-review" aria-labelledby="book-review-title"><div id="book-review-content"></div></dialog>
+  <dialog id="highlight-dialog" aria-labelledby="highlight-title"><div id="highlight-content"></div></dialog>
+  <button type="button" id="highlight-selection-action" class="primary highlight-selection-action" data-action="confirm-selection" hidden>선택한 문구에 형광펜 · 메모</button>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="config.js?v=ver34-pages-3"></script><script src="auth.js?v=ver34-pages-3"></script><script src="catalog.js?v=ver34-pages-3"></script><script src="library.js?v=ver34-pages-3"></script><script src="book-media.js?v=ver34-pages-3"></script>
+<script src="viewport.js?v=ver34-pages-3"></script>
+<script src="account-sync.js?v=ver34-pages-3"></script>
+<script src="glossary.js?v=ver34-pages-3"></script>
+<script src="prince-corrections.js?v=ver34-pages-3"></script>
+<script src="reader-text.js?v=ver34-pages-3"></script>
+<script src="highlights.js?v=ver34-pages-3"></script>
+<script src="reading-time.js?v=ver34-pages-3"></script>
+<script src="reader-pages.js?v=ver34-pages-3"></script>
+<script src="app.js?v=ver34-pages-3"></script>
+
+</body>
+</html>

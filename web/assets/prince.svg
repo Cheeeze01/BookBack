@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="540" viewBox="0 0 620 540">
+<defs><linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a9bcb0"/><stop offset="1" stop-color="#668878"/></linearGradient><pattern id="grain" width="11" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".6" fill="#456c5e" opacity=".17"/></pattern></defs>
+<g fill="#bd9751"><path d="m98 104 3 10 11 3-11 3-3 10-3-10-11-3 11-3z"/><path d="m496 134 4 15 15 4-15 4-4 15-4-15-15-4 15-4z"/><path d="m424 55 2 8 8 2-8 2-2 8-2-8-8-2 8-2z"/><circle cx="202" cy="60" r="3"/><circle cx="540" cy="248" r="3"/><circle cx="85" cy="267" r="2"/><circle cx="354" cy="111" r="2"/></g>
+<ellipse cx="308" cy="472" rx="185" ry="21" fill="#d9e3d7"/>
+<circle cx="304" cy="371" r="130" fill="url(#p)"/><circle cx="304" cy="371" r="130" fill="url(#grain)"/>
+<path d="M189 313Q223 285 254 300T322 281M182 380Q238 367 245 400T333 434M368 299Q338 342 376 359T407 422" fill="none" stroke="#d2ded0" stroke-width="3" opacity=".5"/>
+<ellipse cx="305" cy="378" rx="215" ry="40" fill="none" stroke="#c8b185" stroke-width="3" transform="rotate(-20 305 378)"/>
+<path d="M297 175Q275 181 271 218L264 282Q294 298 325 278L320 215Q322 185 306 174Z" fill="#718f74"/>
+<path d="m275 254-7 37 18 3 12-37m7 0 6 37 18-4-10-40" fill="#374e44"/>
+<path d="m269 289-8 8q17 6 25-2v-6m27-2 5 8q17 2 20-5l-13-7" fill="#635946"/>
+<path d="m309 190 21 39 18-3" fill="none" stroke="#718f74" stroke-width="14" stroke-linecap="round"/>
+<path d="m273 190-23 36" stroke="#718f74" stroke-width="13" stroke-linecap="round"/>
+<circle cx="297" cy="150" r="31" fill="#ead1a4"/>
+<path d="m268 154-9-26 15 4 2-20 15 10 12-16 5 18 19-3-4 14 14 5-16 17-8-17-13 8-14-4Z" fill="#d2aa54"/>
+<path d="M278 179Q294 190 314 179L313 193Q293 201 279 189Z" fill="#efbd61"/>
+<path d="M306 185Q354 152 398 177T474 159Q430 204 393 190T308 202Z" fill="#edbb62"/>
+<circle cx="287" cy="155" r="1.6" fill="#594c37"/><circle cx="309" cy="153" r="1.6" fill="#594c37"/>
+<path d="m291 166q8 5 13-1" fill="none" stroke="#b18767" stroke-width="1.5"/>
+<path d="m389 288 2-51" stroke="#456a51" stroke-width="3"/><path d="m391 269q-23-14-21-1 5 15 21 1m1-13q24-14 20-1-8 12-20 1" fill="#527a5a"/>
+<path d="M381 236q-19-11-7-20-2-18 13-13 8-17 17-3 18-1 15 12 15 12 1 20-5 13-18 7-14 10-21-3" fill="#c76d57"/><path d="M385 216q18-14 23 3-2 16-19 8Z" fill="#df8d71"/>
+<path d="M158 211q10-15 22-4-18-2-22 4" fill="#6b8977"/>
+</svg>

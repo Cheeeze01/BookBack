@@ -1,0 +1,17 @@
+.highlight-note{cursor:pointer;border-left:5px solid var(--highlight-fill,#fff0a3)}
+.highlight-note:focus-visible{outline:3px solid #a56532;outline-offset:3px}
+.highlight-note:hover{border-color:#b4895c;background:#fffdf6}
+.highlight-note blockquote{margin:12px 0;padding:10px 13px;border-radius:8px;background:var(--highlight-fill,#fff0a3);color:#3c2c22;white-space:pre-wrap;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.highlight-note .note-jump{display:block;text-align:right;color:#89502f;font-size:13px;font-weight:700;margin-top:14px}
+.highlight-jump-target{outline:3px solid #a25a25;outline-offset:3px;animation:highlight-arrival 1s ease-in-out 3}
+@keyframes highlight-arrival{50%{outline-color:#f69c35;outline-offset:5px}}
+@media(prefers-reduced-motion:reduce){.highlight-jump-target{animation:none}}
+.reading-stats{max-width:560px;margin:0 auto}.reading-stats h3{font-size:22px;margin:2px 0 8px;word-break:keep-all}
+.stats-measure-note{font-size:13px;color:#80694f;line-height:1.65;margin:0 0 18px}
+.reading-time-list{margin:0;padding:16px 18px;border:1px solid #dfc9ac;border-radius:16px;background:#fff}
+.reading-time-list div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:9px 0;flex-wrap:wrap}.reading-time-list dt{font-size:16px}.reading-time-list dd{font-size:20px;font-weight:800;margin:0;font-variant-numeric:tabular-nums;color:#643b26}
+.reading-time-list .time-total{padding-top:12px;border-top:1px dashed #d5b895}
+.reading-donut{display:block;width:min(240px,70vw);height:auto;margin:20px auto 12px}.reading-donut text{font-family:inherit;fill:#543826;text-anchor:middle}.donut-label{font-size:8px}.donut-total{font-size:12px;font-weight:800}.donut-seconds{font-size:9px}
+.reading-time-legend{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;font-size:14px}.reading-time-legend span::before{content:'';display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:7px;vertical-align:-1px}.legend-reading::before{background:#c6532f}.legend-activity::before{background:#52987c}
+.reading-extra{padding:17px 15px;text-align:center;background:#fff0b5;border-radius:15px;font-size:20px;font-weight:800;color:#623922;line-height:1.6;word-break:keep-all;margin:22px 0 12px}.reading-extra strong{color:#b34823;font-size:27px}
+@media(max-width:420px){.reading-donut{width:180px;margin:14px auto 8px}.reading-time-list{padding:12px 14px}.reading-time-list dt{font-size:14px}.reading-time-list dd{font-size:18px}.reading-extra{font-size:18px}}

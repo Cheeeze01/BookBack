@@ -1,0 +1,11 @@
+{
+  "appId": "com.starbook.reading",
+  "appName": "책가방",
+  "webDir": "web",
+  "server": {
+    "androidScheme": "https"
+  },
+  "loggingBehavior": "none",
+  "android": { "adjustMarginsForEdgeToEdge": "disable" },
+  "plugins": { "CapacitorHttp": { "enabled": true } }
+}

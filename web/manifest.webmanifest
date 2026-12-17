@@ -1,0 +1,17 @@
+{
+  "name": "책가방 · 읽고, 생각을 나누다",
+  "short_name": "책가방",
+  "lang": "ko",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fffdf5",
+  "theme_color": "#fffdf5",
+  "icons": [
+    {
+      "src": "assets/icon-flat.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

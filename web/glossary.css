@@ -1,0 +1,16 @@
+@font-face{font-family:StarbookRoundGloss;src:url('assets/fonts/gloss-round/StarbookRoundGloss.woff') format('woff');font-style:normal;font-weight:400;font-display:swap}
+/* Captions are generated content, never extra source-text nodes or saved quote offsets. */
+.reading-text .reader-gloss{position:relative;display:inline-block;max-width:100%;margin:0;padding-top:var(--gloss-height,1em);vertical-align:baseline;line-height:1.28;text-align:center;white-space:nowrap;border-radius:3px;cursor:help;color:inherit;text-indent:0}
+/* The caption never determines the word's width or adds horizontal spacing. */
+.reader-gloss::before{content:attr(data-meaning);position:absolute;top:0;left:50%;width:max-content;max-width:var(--gloss-max,9em);display:block;margin:0;color:#b92930;font:400 clamp(12px,.6em,18px)/1.3 StarbookRoundGloss,'Noto Sans KR',sans-serif;letter-spacing:0;white-space:normal;overflow-wrap:anywhere;transform:translateX(calc(-50% + var(--gloss-shift,0px)));transform-origin:center;text-shadow:none;pointer-events:none;user-select:none;-webkit-user-select:none}
+.reading-text .reader-gloss>strong{font-family:inherit;font-size:inherit;font-weight:850;color:inherit;line-height:inherit}
+.reader-gloss:focus-visible{outline:2px dashed #bc3137;outline-offset:3px}
+.reader-gloss:hover::before{color:#a61d26}
+.reader-gloss .reader-highlight{cursor:help}
+.glossary-definition{max-width:100%}
+.glossary-definition .eyebrow{color:#b92930}
+.glossary-definition h2{margin-top:8px}
+.glossary-meaning{font-size:18px;line-height:1.8;color:var(--ink,#45342a);word-break:keep-all;overflow-wrap:anywhere}
+.glossary-definition h3{margin-top:24px;font-size:14px;color:#78675c}
+.glossary-definition blockquote{margin:10px 0 22px;padding:12px 16px;border-left:3px solid #dc7771;background:#fff7ed;color:#62534b;font-size:15px;line-height:1.8;overflow-wrap:anywhere}
+@media(prefers-contrast:more){.reader-gloss::before{color:#a00012;text-shadow:none}}
